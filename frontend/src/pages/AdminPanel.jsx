@@ -3,7 +3,7 @@ import { CheckCircle2, Clock3, Inbox, Search } from 'lucide-react'
 import { useCallback, useMemo, useState } from 'react'
 import './AdminPanel.css'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+const API_URL = import.meta.env.VITE_API_URL || '/api'
 const BOOKING_STATUSES = ['Pending', 'Under Review', 'Temporarily Held', 'Confirmed', 'Cancelled', 'Rejected']
 
 export default function AdminPanel() {

@@ -1,0 +1,213 @@
+#features.features-page {
+  padding: 5rem 1.25rem;
+  background: #fff;
+  font-family: 'Manrope', sans-serif;
+}
+
+#features .features-intro {
+  max-width: 720px;
+  margin: 0 auto 3.5rem;
+  text-align: center;
+}
+
+#features .features-intro .eyebrow {
+  margin-bottom: .6rem;
+  color: var(--green);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+#features .features-intro h2 {
+  margin: 0 0 1rem;
+  color: var(--charcoal);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -.025em;
+  line-height: 1.1;
+}
+
+#features .features-intro .intro-subtext {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+#features .apple-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+#features .apple-card {
+  position: relative;
+  display: flex;
+  height: 580px;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  padding: 3.25rem 2rem;
+  text-align: center;
+  transition: transform .35s cubic-bezier(.25, 1, .5, 1);
+}
+
+#features .apple-card--full {
+  grid-column: 1 / -1;
+  height: 600px;
+}
+
+#features .apple-card--light {
+  background: #f5f7f2;
+  color: var(--charcoal);
+}
+
+#features .apple-card--dark {
+  background: #183727;
+  color: #f5f7f2;
+}
+
+#features .apple-card--top {
+  justify-content: flex-start;
+}
+
+#features .apple-card--bottom {
+  justify-content: flex-end;
+}
+
+#features .apple-card__content {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+}
+
+#features .apple-card__title {
+  margin: 0 0 .5rem;
+  font-size: clamp(1.75rem, 2.5vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.12;
+}
+
+#features .apple-card__desc {
+  margin: 0 0 1.25rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  opacity: .9;
+}
+
+#features .apple-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .85rem;
+}
+
+#features .btn-apple {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .65rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: .92rem;
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .3s ease;
+}
+
+#features .btn-apple--primary {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: #fff;
+}
+
+#features .btn-apple--primary:hover {
+  border-color: var(--green);
+  background: var(--green);
+}
+
+#features .btn-apple--outline {
+  border-color: var(--green);
+  background: transparent;
+  color: var(--green);
+}
+
+#features .apple-card--dark .btn-apple--outline {
+  border-color: #d6bd73;
+  color: #f3d9ae;
+}
+
+#features .btn-apple--outline:hover {
+  background: var(--green);
+  color: #fff;
+}
+
+#features .apple-card--dark .btn-apple--outline:hover {
+  background: #d6bd73;
+  color: #183727;
+}
+
+#features .apple-card__media {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+}
+
+#features .apple-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s cubic-bezier(.25, 1, .5, 1);
+}
+
+#features .apple-card:hover .apple-card__media img {
+  transform: scale(1.025);
+}
+
+#features .apple-card--dark.apple-card--top::after,
+#features .apple-card--dark.apple-card--bottom::after,
+#features .apple-card--light.apple-card--top::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  content: '';
+}
+
+#features .apple-card--dark.apple-card--top::after {
+  background: linear-gradient(to bottom, rgba(24,55,39,.94), rgba(24,55,39,.36) 54%, transparent);
+}
+
+#features .apple-card--dark.apple-card--bottom::after {
+  background: linear-gradient(to top, rgba(24,55,39,.96), rgba(24,55,39,.4) 54%, transparent);
+}
+
+#features .apple-card--light.apple-card--top::after {
+  background: linear-gradient(to bottom, rgba(245,247,242,.96), rgba(245,247,242,.55) 48%, transparent);
+}
+
+@media (max-width: 768px) {
+  #features .apple-bento-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #features .apple-card,
+  #features .apple-card--full {
+    height: 500px;
+    padding: 2.5rem 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #features .apple-card,
+  #features .apple-card__media img,
+  #features .btn-apple {
+    transition: none;
+  }
+}

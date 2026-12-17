@@ -1,0 +1,22 @@
+:root {
+  font-family: 'Manrope', sans-serif;
+  color: #303B35;
+  background: #F5F7F2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --forest: #244C38;
+  --green: #39734F;
+  --sage: #8EAD91;
+  --light: #F5F7F2;
+  --charcoal: #303B35;
+  --muted: #748078;
+  --border: #E5EAE4;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+#home, #about, #features, #masterplan, #amenities, #development, #gallery, #central-park, #contact { scroll-margin-top: 92px; }

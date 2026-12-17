@@ -1,0 +1,50 @@
+/*
+ * From Uiverse.io by satyamchaudharydev - https://uiverse.io/satyamchaudharydev/quick-chicken-50
+ * MIT License, Copyright (c) satyamchaudharydev (satyam)
+ */
+.uiverse-text-button {
+  --uiverse-animation-color: #37ff8b;
+}
+
+.uiverse-button-label {
+  position: relative;
+  display: inline-grid;
+  vertical-align: middle;
+  line-height: inherit;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.uiverse-button-label-actual {
+  grid-area: 1 / 1;
+  color: inherit;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px currentColor;
+}
+
+.uiverse-button-label-hover {
+  position: absolute;
+  inset: 0 auto 0 0;
+  box-sizing: border-box;
+  width: 0;
+  overflow: hidden;
+  border-right: 4px solid var(--uiverse-animation-color);
+  color: var(--uiverse-animation-color);
+  -webkit-text-fill-color: var(--uiverse-animation-color);
+  -webkit-text-stroke: 1px var(--uiverse-animation-color);
+  white-space: nowrap;
+  transition: width 0.5s;
+}
+
+.uiverse-text-button:hover .uiverse-button-label-hover,
+.uiverse-text-button:focus-visible .uiverse-button-label-hover {
+  width: 100%;
+  filter: drop-shadow(0 0 23px var(--uiverse-animation-color));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uiverse-button-label-hover {
+    transition: none;
+  }
+}
